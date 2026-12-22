@@ -1,5 +1,7 @@
 # Microscopy Image Analysis Platform
 
+![anteprima](Screen_microscopy-platform.png)
+
 This is my project on nucleus segmentation in fluorescence microscopy images, made during the ITS Prime AI Specialist course. I wanted to see how far a classic image processing pipeline can go, how much a pretrained deep learning model (Cellpose) improves on it, and whether fine-tuning that model on my dataset helps.
 Short answer: Cellpose is much better than the classic method. Fine-tuning did not give a meaningful improvement.
 It is a study project, not a diagnostic tool.
