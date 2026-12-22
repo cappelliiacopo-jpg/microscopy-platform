@@ -9,3 +9,4 @@ tifffile
 pillow
 pytest
 cellpose
+
